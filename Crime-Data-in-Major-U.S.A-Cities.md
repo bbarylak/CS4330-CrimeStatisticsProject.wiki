@@ -1,6 +1,6 @@
 ## Team Members
 * **Gary Carpender**: gcarpender@angelo.edu
-* **Brodey Barylak**: name@angelo.edu
+* **Brodey Barylak**: bbarylak@angelo.edu
 
 ## Project Repo:
 * https://github.com/[bbarylak/CS4330-CrimeStatisticsProject](https://github.com/bbarylak/CS4330-CrimeStatisticsProject)
