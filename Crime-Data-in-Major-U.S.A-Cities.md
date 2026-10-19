@@ -12,7 +12,15 @@
 
 ## Datasets:
 **LAPD Crime Data from 2020 to 2024**: https://catalog.data.gov/dataset/crime-data-from-2020-to-present?from_hint=eyJrZXl3b3JkIjoiY3JpbWUifQ%3D%3D
-* insert data breakdown here
+* A CSV file containing 28 columns and a little over 1 million rows that give detailed descriptions of crimes, perpetrators, victims, etc.
+* "DR_NO" gives unique identifiers to each row, and "Date Rptd", "DATE OCC", "TIME OCC" give the date and time when the crime was reported and when it actually occurred.
+* "AREA" and "AREA NAME" give the location the crime was reported from in both integer ID and readable text format.
+* "Premis Cd" and "Premis Cd Desc" give descriptions of the setting the crime took place in (For example: Single Family Home, Sidewalk, Parking Lot, etc).
+* "Crm Cd" and "Crm Cd Desc" give the type of crime(s) committed in an integer ID and readable text format. ("Crm Cd" has 5 total columns to account for multiple crimes being committed by a single person at one time. The first column has no number at the end and is the 9th column, while the rest have the numbers 1-4 at the end and are towards the end of the table)
+* "Vict Age", "Vict Sex", and "Vict Descent" give details about the victim of each crime.
+* "Weapon Used Cd" and "Weapon Desc" give the type of weapon, if any, used in a crime in integer and text format.
+* "Status" and "Status Desc" give the current status of this report (as of this dataset's last update) in integer and text format.
+* "LOCATION", "LAT", and "LON" give the written name of the location the crime was committed, as well as the latitude/longitude coordinates. 
 
 **Chicago PD Crimes - 2001 to Present**: https://catalog.data.gov/dataset/crimes-2001-to-present?from_hint=eyJrZXl3b3JkIjoiY3JpbWUifQ%3D%3D
 * A CSV file containing 22 columns and ~412,000 rows that record information of reported incidents of crime in Chicago.
